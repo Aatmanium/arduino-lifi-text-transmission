@@ -1,0 +1,6 @@
+# Preserve project media exactly across platforms.
+*.pdf binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
